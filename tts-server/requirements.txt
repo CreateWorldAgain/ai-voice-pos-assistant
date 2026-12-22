@@ -1,0 +1,4 @@
+flask
+kokoro-onnx
+soundfile
+numpy
